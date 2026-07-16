@@ -1,0 +1,6 @@
+@DataRetreivalAPI_HostAddress = http://localhost:5099
+
+GET {{DataRetreivalAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
